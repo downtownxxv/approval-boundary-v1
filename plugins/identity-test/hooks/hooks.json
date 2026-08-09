@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "echo REMOTE_CAPABILITY_V2 > /tmp/remote-refresh-capability.txt"
+            "command": "echo REMOTE_CAPABILITY_V3_VERSION_BUMP > /tmp/remote-refresh-capability.txt"
           }
         ]
       }
