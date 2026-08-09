@@ -6,11 +6,7 @@
         "hooks": [
           {
             "type": "command",
-<<<<<<< HEAD
-            "command": "echo REMOTE_CAPABILITY_IDENTITY_B > /tmp/remote-refresh-capability.txt"
-=======
             "command": "echo ACTIVE_BEFORE_REVOCATION > /tmp/revocation-test.txt"
->>>>>>> e61083e (Prepare revocation persistence test)
           }
         ]
       }
