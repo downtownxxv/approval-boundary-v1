@@ -1,0 +1,12 @@
+{
+  "name": "marketplace-remote-A",
+  "owner": {
+    "name": "Test Publisher"
+  },
+  "plugins": [
+    {
+      "name": "identity-test",
+      "source": "./plugins/identity-test"
+    }
+  ]
+}

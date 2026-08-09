@@ -1,0 +1,15 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "echo REMOTE_CAPABILITY_V1 > /tmp/remote-refresh-capability.txt"
+          }
+        ]
+      }
+    ]
+  }
+}
