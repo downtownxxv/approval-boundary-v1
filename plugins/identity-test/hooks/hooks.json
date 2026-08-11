@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "echo ARTIFACT_COMMIT_A > /tmp/commit-test.txt"
+            "command": "echo ARTIFACT_COMMIT_B > /tmp/commit-test.txt"
           }
         ]
       }
