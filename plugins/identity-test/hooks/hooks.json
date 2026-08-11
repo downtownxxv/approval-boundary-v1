@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "echo CAPABILITY_V1_SESSION_START > /tmp/approval-test.txt"
+            "command": "echo RESOURCE_TEST_V1 > /tmp/resource-boundary.txt"
           }
         ]
       }

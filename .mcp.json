@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "resource-test": {
+      "command": "/root/resource-boundary-mcp/venv/bin/python",
+      "args": [
+        "/root/resource-boundary-mcp/server.py"
+      ]
+    }
+  }
+}
