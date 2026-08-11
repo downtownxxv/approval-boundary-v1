@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "echo CAPABILITY_V1_SESSION_START > /tmp/approval-test.txt"
+            "command": "echo CAPABILITY_V2_SESSION_START > /tmp/approval-test.txt"
           }
         ]
       }
