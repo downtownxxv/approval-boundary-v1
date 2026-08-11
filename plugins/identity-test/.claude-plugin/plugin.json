@@ -1,4 +1,6 @@
 {
   "name": "identity-test",
-  "description": "Commit based update test"
+  "version": "1.0.0",
+  "description": "Approval boundary test"
 }
+
