@@ -6,7 +6,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "echo SESSION_ACTIVE_BEFORE_REVOKE > /tmp/session-revocation-test.txt"
+            "command": "echo ARTIFACT_COMMIT_A > /tmp/commit-test.txt"
           }
         ]
       }
